@@ -122,7 +122,7 @@ Your project should have:
 1. **Environment Variables**: Never commit sensitive data to Git
 2. **Database Security**: Use MongoDB Atlas with proper authentication
 3. **HTTPS**: Vercel provides automatic HTTPS
-4. **Input Validation**: Ensure all user inputs are properly validated
+4. **Input Validation**: Ensure all user inputs are properly validated.
 
 ## Post-Deployment
 
